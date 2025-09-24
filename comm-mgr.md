@@ -74,7 +74,7 @@ Your natural strengths (Responsibility, Arranger, Belief, Futuristic, Connectedn
 - [ ] Help plan second contest (token-related, bigger prize pool).  
 - [ ] Finalize NFT catalog and prepare launch-ready folder.  
 - [ ] Create a lightweight **monthly report**:  
-  - # of Scalpatron subscribers  
+  - Scalpatron subscribers  
   - Social activity (posts, contests, winners)  
   - Pending tasks/ideas for next month  
 
